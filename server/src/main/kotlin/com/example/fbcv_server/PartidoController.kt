@@ -9,13 +9,13 @@ import org.springframework.web.bind.annotation.RestController
 
 @RestController
 @RequestMapping("/api/partidos")
-class PartidoController(private val repository: PartidoRepository) {
+class PartidoController(private val datos: DataStore) {
     @GetMapping
     fun listar(
         @RequestParam(required = false) enDirecto: Boolean?,
         @RequestParam(required = false) q: String?
     ): List<Partido> {
-        val base = if (enDirecto == true) repository.findByEnDirectoTrue() else repository.findAll()
+        val base = if (enDirecto == true) datos.partidosEnDirecto() else datos.partidos()
         val texto = q?.trim().orEmpty()
         val filtrados = if (texto.isEmpty()) base else base.filter { coincide(it, texto) }
         return filtrados.sortedWith(compareBy({ it.fecha }, { it.hora }))
@@ -23,7 +23,7 @@ class PartidoController(private val repository: PartidoRepository) {
 
     @GetMapping("/{id}")
     fun detalle(@PathVariable id: String): ResponseEntity<Partido> =
-        repository.findById(id).orElse(null)
+        datos.partido(id)
             ?.let { ResponseEntity.ok(it) }
             ?: ResponseEntity.notFound().build()
 

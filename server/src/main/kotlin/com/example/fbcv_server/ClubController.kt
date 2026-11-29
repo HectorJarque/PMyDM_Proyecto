@@ -11,20 +11,15 @@ import kotlin.math.roundToInt
 
 @RestController
 @RequestMapping("/api/clubes")
-class ClubController(
-    private val clubRepository: ClubRepository,
-    private val partidoRepository: PartidoRepository,
-    private val jugadorRepository: JugadorRepository
-) {
+class ClubController(private val datos: DataStore) {
 
     @GetMapping
     fun buscar(@RequestParam(required = false) nombre: String?): List<Club> =
-        if (nombre.isNullOrBlank()) clubRepository.findAll()
-        else clubRepository.findByNombreContainingIgnoreCase(nombre)
+        if (nombre.isNullOrBlank()) datos.clubes() else datos.clubesPorNombre(nombre)
 
     @GetMapping("/{id}")
     fun detalle(@PathVariable id: String): ResponseEntity<Club> =
-        clubRepository.findById(id).orElse(null)
+        datos.club(id)
             ?.let { ResponseEntity.ok(it) }
             ?: ResponseEntity.notFound().build()
 
@@ -33,14 +28,14 @@ class ClubController(
         @PathVariable id: String,
         @RequestParam(required = false) equipoId: String?
     ): ResponseEntity<Any> {
-        val club = clubRepository.findById(id).orElse(null)
+        val club = datos.club(id)
             ?: return noEncontrado("Club no encontrado")
         val equipo = club.equipos.firstOrNull { equipoId == null || it.equipoId == equipoId }
             ?: return noEncontrado("El club no tiene ese equipo")
         val stats = equipo.estadisticas
             ?: return noEncontrado("El equipo no tiene estadísticas")
 
-        val jugadores = jugadorRepository.findByClubId(id)
+        val jugadores = datos.jugadoresDeClub(id)
             .filter { it.equipoId == null || it.equipoId == equipo.equipoId }
             .sortedBy { it.nombre }
 
@@ -67,7 +62,7 @@ class ClubController(
         @PathVariable id: String,
         @RequestParam(required = false) mes: String?
     ): List<Partido> {
-        val partidos = partidoRepository.findByLocalClubIdOrVisitanteClubId(id, id)
+        val partidos = datos.partidosDeClub(id)
         val delMes = if (mes.isNullOrBlank()) partidos else partidos.filter { it.fecha.startsWith(mes) }
         return delMes.sortedWith(compareBy({ it.fecha }, { it.hora }))
     }

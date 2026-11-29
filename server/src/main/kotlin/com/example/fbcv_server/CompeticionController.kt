@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController
 
 @RestController
 @RequestMapping("/api/competiciones")
-class CompeticionController(private val repository: CompeticionRepository) {
+class CompeticionController(private val datos: DataStore) {
 
     @GetMapping
     fun listar(
@@ -18,22 +18,31 @@ class CompeticionController(private val repository: CompeticionRepository) {
         @RequestParam(required = false) fase: String?,
         @RequestParam(required = false) grupo: String?
     ): List<CompeticionResumen> =
-        repository.findAll()
+        datos.competiciones()
             .filter { tipo.isNullOrBlank() || it.tipo == tipo }
             .filter { categoria.isNullOrBlank() || it.categoria == categoria }
             .filter { fase.isNullOrBlank() || it.fase == fase }
             .filter { grupo.isNullOrBlank() || it.grupo == grupo }
-            .map { CompeticionResumen(it.id.orEmpty(), it.tipo, it.nombre, it.categoria, it.fase, it.grupo) }
+            .map {
+                CompeticionResumen(
+                    it.id.orEmpty(),
+                    it.tipo,
+                    it.nombre,
+                    it.categoria,
+                    it.fase,
+                    it.grupo
+                )
+            }
 
     @GetMapping("/{id}")
     fun detalle(@PathVariable id: String): ResponseEntity<Competicion> =
-        repository.findById(id).orElse(null)
+        datos.competicion(id)
             ?.let { ResponseEntity.ok(it) }
             ?: ResponseEntity.notFound().build()
 
     @GetMapping("/{id}/clasificacion")
     fun clasificacion(@PathVariable id: String): ResponseEntity<List<FilaClasificacion>> {
-        val competicion = repository.findById(id).orElse(null)
+        val competicion = datos.competicion(id)
             ?: return ResponseEntity.notFound().build()
         val ordenada = competicion.clasificacion.sortedWith(
             compareByDescending<FilaClasificacion> { it.puntos }

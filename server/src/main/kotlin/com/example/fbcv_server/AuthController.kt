@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RestController
 
 @RestController
 @RequestMapping("/api/auth")
-class AuthController(private val repository: UsuarioRepository) {
+class AuthController(private val datos: DataStore) {
 
     private val encoder = BCryptPasswordEncoder()
 
@@ -19,12 +19,12 @@ class AuthController(private val repository: UsuarioRepository) {
     fun registro(@Valid @RequestBody request: RegistroRequest): ResponseEntity<Any> {
         val email = request.email.trim().lowercase()
 
-        if (repository.existsByEmail(email)) {
+        if (datos.existeUsuario(email)) {
             return ResponseEntity.status(HttpStatus.CONFLICT)
                 .body(ErrorResponse("Ya existe una cuenta con ese email"))
         }
 
-        val usuario = repository.save(
+        val usuario = datos.guardarUsuario(
             Usuario(
                 nombre = request.nombre.trim(),
                 email = email,
@@ -37,7 +37,7 @@ class AuthController(private val repository: UsuarioRepository) {
 
     @PostMapping("/login")
     fun login(@Valid @RequestBody request: LoginRequest): ResponseEntity<Any> {
-        val usuario = repository.findByEmail(request.email.trim().lowercase())
+        val usuario = datos.usuarioPorEmail(request.email.trim().lowercase())
 
         if (usuario == null || !encoder.matches(request.password, usuario.passwordHash)) {
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED)
