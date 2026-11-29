@@ -1,4 +1,4 @@
-package com.example.fbcv
+package com.example.fbcv.util
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -6,15 +6,13 @@ import org.junit.Test
 
 class AuthValidatorTest {
 
-    // ---------- Email ----------
-
     @Test
     fun email_valido_devuelve_null() {
         val validos = listOf(
             "hola@hotmail.com",
             "juan.perez+liga@correo.es",
             "a@b.co",
-            "  hola@hotmail.com  " // los espacios de los extremos se ignoran
+            "  hola@hotmail.com  "
         )
         for (email in validos) {
             assertNull("Debería ser válido: $email", AuthValidator.validateEmail(email))
@@ -39,8 +37,6 @@ class AuthValidatorTest {
         }
     }
 
-    // ---------- Contrasena ----------
-
     @Test
     fun password_de_6_o_mas_caracteres_devuelve_null() {
         assertNull(AuthValidator.validatePassword("123456"))
@@ -53,8 +49,6 @@ class AuthValidatorTest {
         assertEquals(AuthValidator.ERROR_PASSWORD, AuthValidator.validatePassword(""))
     }
 
-    // ---------- Nombre ----------
-
     @Test
     fun nombre_con_texto_devuelve_null() {
         assertNull(AuthValidator.validateName("Héctor"))
@@ -65,8 +59,6 @@ class AuthValidatorTest {
         assertEquals(AuthValidator.ERROR_NAME, AuthValidator.validateName(""))
         assertEquals(AuthValidator.ERROR_NAME, AuthValidator.validateName("   "))
     }
-
-    // ---------- Login ----------
 
     @Test
     fun login_con_datos_validos_devuelve_null() {
@@ -96,8 +88,6 @@ class AuthValidatorTest {
             AuthValidator.validateLogin("hola", "1")
         )
     }
-
-    // ---------- Registro ----------
 
     @Test
     fun registro_con_datos_validos_devuelve_null() {
