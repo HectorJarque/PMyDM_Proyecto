@@ -1,4 +1,4 @@
-package com.example.fbcv
+package com.example.fbcv.data
 
 import android.content.Context
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -14,6 +14,7 @@ class SessionManager(private val context: Context) {
 
     private val loggedKey = booleanPreferencesKey("logged_in")
     private val nameKey = stringPreferencesKey("user_name")
+
     val isLoggedIn: Flow<Boolean> = context.dataStore.data.map { it[loggedKey] ?: false }
     val userName: Flow<String> = context.dataStore.data.map { it[nameKey] ?: "" }
 
