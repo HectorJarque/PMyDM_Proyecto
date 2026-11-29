@@ -1,4 +1,4 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.dto
 
 import jakarta.validation.constraints.NotBlank
 import jakarta.validation.constraints.Pattern
@@ -26,4 +26,3 @@ data class LoginRequest(
 )
 
 data class AuthResponse(val id: String, val nombre: String, val email: String)
-data class ErrorResponse(val mensaje: String)

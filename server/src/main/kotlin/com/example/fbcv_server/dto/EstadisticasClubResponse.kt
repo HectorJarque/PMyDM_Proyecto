@@ -1,4 +1,6 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.dto
+
+import com.example.fbcv_server.model.Jugador
 
 data class TiroResumen(val aciertos: Int, val intentos: Int, val porcentaje: Int)
 
