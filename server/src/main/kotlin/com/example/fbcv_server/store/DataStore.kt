@@ -1,7 +1,11 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.store
 
-//  - MongoDataStore: la normal, lee y escribe en MongoDB Atlas.
-//  - DemoDataStore: perfil "demo", sin MongoDB; usa los JSON de src/main/resources/datos en memoria.
+import com.example.fbcv_server.model.Club
+import com.example.fbcv_server.model.Competicion
+import com.example.fbcv_server.model.Jugador
+import com.example.fbcv_server.model.Partido
+import com.example.fbcv_server.model.Usuario
+
 interface DataStore {
     fun clubes(): List<Club>
     fun club(id: String): Club?
@@ -20,5 +24,6 @@ interface DataStore {
     fun usuarioPorEmail(email: String): Usuario?
     fun existeUsuario(email: String): Boolean
     fun guardarUsuario(usuario: Usuario): Usuario
+
     fun estado(): String
 }
