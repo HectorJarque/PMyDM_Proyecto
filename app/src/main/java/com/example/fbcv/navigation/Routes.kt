@@ -1,4 +1,4 @@
-package com.example.fbcv
+package com.example.fbcv.navigation
 
 object Routes {
     const val SPLASH = "splash"
