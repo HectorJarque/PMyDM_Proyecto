@@ -1,5 +1,7 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.controller
 
+import com.example.fbcv_server.model.Partido
+import com.example.fbcv_server.store.DataStore
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.PathVariable
@@ -10,6 +12,7 @@ import org.springframework.web.bind.annotation.RestController
 @RestController
 @RequestMapping("/api/partidos")
 class PartidoController(private val datos: DataStore) {
+
     @GetMapping
     fun listar(
         @RequestParam(required = false) enDirecto: Boolean?,

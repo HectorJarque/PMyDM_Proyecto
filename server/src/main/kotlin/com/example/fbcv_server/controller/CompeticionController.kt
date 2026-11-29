@@ -1,5 +1,9 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.controller
 
+import com.example.fbcv_server.dto.CompeticionResumen
+import com.example.fbcv_server.model.Competicion
+import com.example.fbcv_server.model.FilaClasificacion
+import com.example.fbcv_server.store.DataStore
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.PathVariable
@@ -23,16 +27,7 @@ class CompeticionController(private val datos: DataStore) {
             .filter { categoria.isNullOrBlank() || it.categoria == categoria }
             .filter { fase.isNullOrBlank() || it.fase == fase }
             .filter { grupo.isNullOrBlank() || it.grupo == grupo }
-            .map {
-                CompeticionResumen(
-                    it.id.orEmpty(),
-                    it.tipo,
-                    it.nombre,
-                    it.categoria,
-                    it.fase,
-                    it.grupo
-                )
-            }
+            .map { CompeticionResumen(it.id.orEmpty(), it.tipo, it.nombre, it.categoria, it.fase, it.grupo) }
 
     @GetMapping("/{id}")
     fun detalle(@PathVariable id: String): ResponseEntity<Competicion> =

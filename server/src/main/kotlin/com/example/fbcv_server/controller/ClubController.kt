@@ -1,5 +1,12 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.controller
 
+import com.example.fbcv_server.dto.ErrorResponse
+import com.example.fbcv_server.dto.EstadisticasClubResponse
+import com.example.fbcv_server.dto.TiroResumen
+import com.example.fbcv_server.model.Club
+import com.example.fbcv_server.model.Partido
+import com.example.fbcv_server.model.Tiro
+import com.example.fbcv_server.store.DataStore
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.GetMapping

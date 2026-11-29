@@ -1,5 +1,11 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.controller
 
+import com.example.fbcv_server.dto.AuthResponse
+import com.example.fbcv_server.dto.ErrorResponse
+import com.example.fbcv_server.dto.LoginRequest
+import com.example.fbcv_server.dto.RegistroRequest
+import com.example.fbcv_server.model.Usuario
+import com.example.fbcv_server.store.DataStore
 import jakarta.validation.Valid
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
