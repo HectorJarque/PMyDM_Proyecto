@@ -1,4 +1,4 @@
-package com.example.fbcv
+package com.example.fbcv.ui.screens.home
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -21,6 +21,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.fbcv.ui.theme.FbcvBlue
+import com.example.fbcv.ui.theme.FbcvGrey
+import com.example.fbcv.ui.theme.FbcvOrange
 
 @Composable
 fun HomeScreen(

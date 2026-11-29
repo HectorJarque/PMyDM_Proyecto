@@ -1,4 +1,4 @@
-package com.example.fbcv
+package com.example.fbcv.ui.screens.login
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,6 +26,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.fbcv.ui.theme.FbcvBlue
+import com.example.fbcv.ui.theme.FbcvOrange
+import com.example.fbcv.util.AuthValidator
 
 @Composable
 fun LoginScreen(onSuccess: (String) -> Unit) {
@@ -74,7 +77,7 @@ fun LoginScreen(onSuccess: (String) -> Unit) {
             onValueChange = { password = it },
             label = { Text("Contraseña") },
             singleLine = true,
-            visualTransformation = PasswordVisualTransformation(), // oculta con puntos
+            visualTransformation = PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
             modifier = Modifier.fillMaxWidth()
         )
@@ -93,10 +96,7 @@ fun LoginScreen(onSuccess: (String) -> Unit) {
                     AuthValidator.validateLogin(email, password)
                 }
                 if (error == null) {
-
-                    // TODO: aqui se llamara a la API de Spring para comprobar o crear el usuario.
-
-                    onSuccess(if (registering) name else email.substringBefore("@"))
+                    onSuccess(if (registering) name.trim() else email.trim().substringBefore("@"))
                 }
             },
             colors = ButtonDefaults.buttonColors(containerColor = FbcvOrange),
