@@ -1,8 +1,7 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.model
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.mongodb.core.mapping.Document
-import org.springframework.data.mongodb.repository.MongoRepository
 
 @Document(collection = "partidos")
 data class Partido(
@@ -31,9 +30,3 @@ data class Pabellon(
     val nombre: String,
     val direccion: String? = null
 )
-
-interface PartidoRepository : MongoRepository<Partido, String> {
-    fun findByEnDirectoTrue(): List<Partido>
-
-    fun findByLocalClubIdOrVisitanteClubId(localClubId: String, visitanteClubId: String): List<Partido>
-}

@@ -1,8 +1,7 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.model
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.mongodb.core.mapping.Document
-
 
 @Document(collection = "clubes")
 data class Club(
@@ -24,7 +23,6 @@ data class Equipacion(
     val camiseta: String? = null,
     val pantalones: String? = null
 )
-
 
 data class Equipo(
     val equipoId: String,

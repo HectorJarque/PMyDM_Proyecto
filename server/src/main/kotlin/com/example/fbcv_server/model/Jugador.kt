@@ -1,8 +1,7 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.model
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.mongodb.core.mapping.Document
-import org.springframework.data.mongodb.repository.MongoRepository
 
 @Document(collection = "jugadores")
 data class Jugador(
@@ -19,7 +18,3 @@ data class EstadisticasJugador(
     val minutosTotales: Int = 0,
     val minutosPorPartido: Int = 0
 )
-
-interface JugadorRepository : MongoRepository<Jugador, String> {
-    fun findByClubId(clubId: String): List<Jugador>
-}

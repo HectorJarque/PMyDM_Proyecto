@@ -1,8 +1,7 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.model
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.mongodb.core.mapping.Document
-import org.springframework.data.mongodb.repository.MongoRepository
 
 @Document(collection = "competiciones")
 data class Competicion(
@@ -25,14 +24,3 @@ data class FilaClasificacion(
     val puntosContra: Int = 0,
     val puntos: Int = 0
 )
-
-data class CompeticionResumen(
-    val id: String,
-    val tipo: String,
-    val nombre: String,
-    val categoria: String,
-    val fase: String,
-    val grupo: String
-)
-
-interface CompeticionRepository : MongoRepository<Competicion, String>

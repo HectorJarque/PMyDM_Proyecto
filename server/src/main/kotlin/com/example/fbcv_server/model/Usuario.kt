@@ -1,4 +1,4 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.model
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.mongodb.core.mapping.Document
