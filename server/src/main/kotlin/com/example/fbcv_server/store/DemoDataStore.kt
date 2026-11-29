@@ -1,5 +1,10 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.store
 
+import com.example.fbcv_server.model.Club
+import com.example.fbcv_server.model.Competicion
+import com.example.fbcv_server.model.Jugador
+import com.example.fbcv_server.model.Partido
+import com.example.fbcv_server.model.Usuario
 import org.springframework.context.annotation.Profile
 import org.springframework.core.io.ClassPathResource
 import org.springframework.stereotype.Component
@@ -7,7 +12,6 @@ import tools.jackson.databind.json.JsonMapper
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap
 
-// Modo demo: sin MongoDB. Lee los mismos JSON que se importan en Compass
 @Component
 @Profile("demo")
 class DemoDataStore(mapper: JsonMapper) : DataStore {
@@ -16,7 +20,7 @@ class DemoDataStore(mapper: JsonMapper) : DataStore {
     private val datosCompeticiones = leer(mapper, "competiciones", Array<Competicion>::class.java)
     private val datosPartidos = leer(mapper, "partidos", Array<Partido>::class.java)
     private val datosJugadores = leer(mapper, "jugadores", Array<Jugador>::class.java)
-    private val usuarios = ConcurrentHashMap<String, Usuario>() // clave: email
+    private val usuarios = ConcurrentHashMap<String, Usuario>()
 
     override fun clubes(): List<Club> = datosClubes
     override fun club(id: String): Club? = datosClubes.firstOrNull { it.id == id }

@@ -1,9 +1,18 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.store
 
+import com.example.fbcv_server.model.Club
+import com.example.fbcv_server.model.Competicion
+import com.example.fbcv_server.model.Jugador
+import com.example.fbcv_server.model.Partido
+import com.example.fbcv_server.model.Usuario
+import com.example.fbcv_server.repository.ClubRepository
+import com.example.fbcv_server.repository.CompeticionRepository
+import com.example.fbcv_server.repository.JugadorRepository
+import com.example.fbcv_server.repository.PartidoRepository
+import com.example.fbcv_server.repository.UsuarioRepository
 import org.springframework.context.annotation.Profile
 import org.springframework.stereotype.Component
 
-// Version normal
 @Component
 @Profile("!demo")
 class MongoDataStore(
