@@ -1,5 +1,6 @@
-package com.example.fbcv_server
+package com.example.fbcv_server.exception
 
+import com.example.fbcv_server.dto.ErrorResponse
 import org.springframework.http.ResponseEntity
 import org.springframework.http.converter.HttpMessageNotReadableException
 import org.springframework.web.bind.MethodArgumentNotValidException
