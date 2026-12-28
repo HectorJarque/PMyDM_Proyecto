@@ -16,10 +16,10 @@ import java.util.concurrent.ConcurrentHashMap
 @Profile("demo")
 class DemoDataStore(mapper: JsonMapper) : DataStore {
 
-    private val datosClubes = leer(mapper, "clubes", Array<Club>::class.java)
-    private val datosCompeticiones = leer(mapper, "competiciones", Array<Competicion>::class.java)
-    private val datosPartidos = leer(mapper, "partidos", Array<Partido>::class.java)
-    private val datosJugadores = leer(mapper, "jugadores", Array<Jugador>::class.java)
+    private val datosClubes = leer(mapper, Ficheros.CLUBES, Array<Club>::class.java)
+    private val datosCompeticiones = leer(mapper, Ficheros.COMPETICIONES, Array<Competicion>::class.java)
+    private val datosPartidos = leer(mapper, Ficheros.PARTIDOS, Array<Partido>::class.java)
+    private val datosJugadores = leer(mapper, Ficheros.JUGADORES, Array<Jugador>::class.java)
     private val usuarios = ConcurrentHashMap<String, Usuario>()
 
     override fun clubes(): List<Club> = datosClubes
@@ -50,7 +50,7 @@ class DemoDataStore(mapper: JsonMapper) : DataStore {
     override fun estado(): String = "modo demo, datos en memoria (${datosClubes.size} clubes)"
 }
 
-private fun <T> leer(mapper: JsonMapper, nombre: String, tipo: Class<Array<T>>): List<T> {
+internal fun <T> leer(mapper: JsonMapper, nombre: String, tipo: Class<Array<T>>): List<T> {
     val texto = ClassPathResource("datos/$nombre.json").inputStream
         .use { String(it.readBytes(), Charsets.UTF_8) }
         .replace("\"_id\"", "\"id\"")

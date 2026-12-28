@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Solo en debug: el servidor local va por HTTP sin cifrar. -->
+    <!-- Android 17 bloquea la red local (10.0.2.2, IPs del PC) sin este permiso. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <application android:usesCleartextTraffic="true" />
+
+</manifest>

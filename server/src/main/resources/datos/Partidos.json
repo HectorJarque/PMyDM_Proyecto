@@ -23,7 +23,125 @@
       "nombre": "Pabellón Municipal Turia",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-1",
+            "nombre": "Dani Tormo Roig",
+            "puntos": 17,
+            "minutos": 29,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 5, "intentos": 5 },
+            "tiros3": { "aciertos": 2, "intentos": 5 }
+          },
+          {
+            "jugadorId": "jug-2",
+            "nombre": "Biel Guillem Climent",
+            "puntos": 11,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 4, "intentos": 8 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-3",
+            "nombre": "Lucas Ferrer Tormo",
+            "puntos": 8,
+            "minutos": 23,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 4, "intentos": 7 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-4",
+            "nombre": "Nuno Máñez Escrivà",
+            "puntos": 17,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 4, "intentos": 5 },
+            "tiros2": { "aciertos": 5, "intentos": 8 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-5",
+            "nombre": "Hugo Alcaraz Cerdà",
+            "puntos": 10,
+            "minutos": 29,
+            "tirosLibres": { "aciertos": 2, "intentos": 2 },
+            "tiros2": { "aciertos": 4, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-6",
+            "nombre": "Nacho Escrivà Moreno",
+            "puntos": 9,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 4, "intentos": 7 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-7",
+            "nombre": "Saúl Navarro Ribes",
+            "puntos": 5,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 3, "intentos": 3 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-8",
+            "nombre": "Oriol Llopis Guillem",
+            "puntos": 11,
+            "minutos": 18,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 4 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-9",
+            "nombre": "Gonzalo Cuenca Navarro",
+            "puntos": 4,
+            "minutos": 16,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 6 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-10",
+            "nombre": "Álex Gil Pons",
+            "puntos": 12,
+            "minutos": 26,
+            "tirosLibres": { "aciertos": 2, "intentos": 4 },
+            "tiros2": { "aciertos": 5, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-11",
+            "nombre": "Joan Cerdà Monleón",
+            "puntos": 14,
+            "minutos": 24,
+            "tirosLibres": { "aciertos": 4, "intentos": 6 },
+            "tiros2": { "aciertos": 2, "intentos": 5 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-12",
+            "nombre": "Eloy Pons Sanchis",
+            "puntos": 19,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 9, "intentos": 13 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-2",
@@ -49,7 +167,125 @@
       "nombre": "Pabellón Marina",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-13",
+            "nombre": "Jordi Furió Ferrer",
+            "puntos": 10,
+            "minutos": 18,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 3 },
+            "tiros3": { "aciertos": 2, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-14",
+            "nombre": "Leo Soler Llopis",
+            "puntos": 18,
+            "minutos": 29,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 7, "intentos": 10 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-15",
+            "nombre": "Marc Roig Furió",
+            "puntos": 3,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-16",
+            "nombre": "Rubén Moreno Peris",
+            "puntos": 9,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-17",
+            "nombre": "Toni Monleón Bosch",
+            "puntos": 10,
+            "minutos": 34,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 5, "intentos": 8 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-18",
+            "nombre": "Víctor Peris Máñez",
+            "puntos": 8,
+            "minutos": 35,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 4, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-19",
+            "nombre": "Aitor Beltrán Cuenca",
+            "puntos": 13,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 2, "intentos": 5 },
+            "tiros3": { "aciertos": 3, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-20",
+            "nombre": "Iván Climent Soler",
+            "puntos": 11,
+            "minutos": 25,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 5 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-21",
+            "nombre": "Adrià Ribes Beltrán",
+            "puntos": 14,
+            "minutos": 16,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 7, "intentos": 11 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-22",
+            "nombre": "Raúl Sanchis Part",
+            "puntos": 16,
+            "minutos": 22,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 5, "intentos": 7 },
+            "tiros3": { "aciertos": 2, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-23",
+            "nombre": "Sergi Bosch Alcaraz",
+            "puntos": 7,
+            "minutos": 35,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 3, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-24",
+            "nombre": "Pau Part Gil",
+            "puntos": 0,
+            "minutos": 31,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 0, "intentos": 0 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-3",
@@ -75,7 +311,125 @@
       "nombre": "Pabellón Albufera",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-7",
+            "nombre": "Saúl Navarro Ribes",
+            "puntos": 16,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 3, "intentos": 5 },
+            "tiros2": { "aciertos": 5, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-8",
+            "nombre": "Oriol Llopis Guillem",
+            "puntos": 14,
+            "minutos": 20,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 5, "intentos": 5 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-9",
+            "nombre": "Gonzalo Cuenca Navarro",
+            "puntos": 12,
+            "minutos": 19,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 3, "intentos": 5 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-10",
+            "nombre": "Álex Gil Pons",
+            "puntos": 16,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 3, "intentos": 5 },
+            "tiros2": { "aciertos": 5, "intentos": 9 },
+            "tiros3": { "aciertos": 1, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-11",
+            "nombre": "Joan Cerdà Monleón",
+            "puntos": 10,
+            "minutos": 27,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 3, "intentos": 4 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-12",
+            "nombre": "Eloy Pons Sanchis",
+            "puntos": 12,
+            "minutos": 31,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 3, "intentos": 3 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-13",
+            "nombre": "Jordi Furió Ferrer",
+            "puntos": 12,
+            "minutos": 25,
+            "tirosLibres": { "aciertos": 3, "intentos": 3 },
+            "tiros2": { "aciertos": 3, "intentos": 3 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-14",
+            "nombre": "Leo Soler Llopis",
+            "puntos": 15,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 3, "intentos": 4 },
+            "tiros2": { "aciertos": 3, "intentos": 6 },
+            "tiros3": { "aciertos": 2, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-15",
+            "nombre": "Marc Roig Furió",
+            "puntos": 19,
+            "minutos": 27,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 3, "intentos": 3 },
+            "tiros3": { "aciertos": 4, "intentos": 7 }
+          },
+          {
+            "jugadorId": "jug-16",
+            "nombre": "Rubén Moreno Peris",
+            "puntos": 11,
+            "minutos": 30,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 5, "intentos": 6 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-17",
+            "nombre": "Toni Monleón Bosch",
+            "puntos": 2,
+            "minutos": 21,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 2 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-18",
+            "nombre": "Víctor Peris Máñez",
+            "puntos": 18,
+            "minutos": 24,
+            "tirosLibres": { "aciertos": 2, "intentos": 4 },
+            "tiros2": { "aciertos": 5, "intentos": 9 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-4",
@@ -101,7 +455,125 @@
       "nombre": "Pabellón Horta",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-19",
+            "nombre": "Aitor Beltrán Cuenca",
+            "puntos": 16,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 3, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 3 },
+            "tiros3": { "aciertos": 3, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-20",
+            "nombre": "Iván Climent Soler",
+            "puntos": 10,
+            "minutos": 24,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 2, "intentos": 6 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-21",
+            "nombre": "Adrià Ribes Beltrán",
+            "puntos": 3,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 3 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-22",
+            "nombre": "Raúl Sanchis Part",
+            "puntos": 16,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 6, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-23",
+            "nombre": "Sergi Bosch Alcaraz",
+            "puntos": 14,
+            "minutos": 30,
+            "tirosLibres": { "aciertos": 3, "intentos": 5 },
+            "tiros2": { "aciertos": 4, "intentos": 8 },
+            "tiros3": { "aciertos": 1, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-24",
+            "nombre": "Pau Part Gil",
+            "puntos": 7,
+            "minutos": 18,
+            "tirosLibres": { "aciertos": 3, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-1",
+            "nombre": "Dani Tormo Roig",
+            "puntos": 16,
+            "minutos": 34,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 5, "intentos": 7 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-2",
+            "nombre": "Biel Guillem Climent",
+            "puntos": 12,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 3, "intentos": 3 },
+            "tiros2": { "aciertos": 3, "intentos": 7 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-3",
+            "nombre": "Lucas Ferrer Tormo",
+            "puntos": 8,
+            "minutos": 16,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 3, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-4",
+            "nombre": "Nuno Máñez Escrivà",
+            "puntos": 11,
+            "minutos": 25,
+            "tirosLibres": { "aciertos": 3, "intentos": 4 },
+            "tiros2": { "aciertos": 4, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-5",
+            "nombre": "Hugo Alcaraz Cerdà",
+            "puntos": 8,
+            "minutos": 29,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-6",
+            "nombre": "Nacho Escrivà Moreno",
+            "puntos": 15,
+            "minutos": 27,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 5, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 2 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-5",
@@ -127,7 +599,125 @@
       "nombre": "Pabellón Municipal Turia",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-1",
+            "nombre": "Dani Tormo Roig",
+            "puntos": 15,
+            "minutos": 24,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 4, "intentos": 7 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-2",
+            "nombre": "Biel Guillem Climent",
+            "puntos": 14,
+            "minutos": 19,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 7, "intentos": 11 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-3",
+            "nombre": "Lucas Ferrer Tormo",
+            "puntos": 6,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 2, "intentos": 4 },
+            "tiros2": { "aciertos": 2, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-4",
+            "nombre": "Nuno Máñez Escrivà",
+            "puntos": 14,
+            "minutos": 21,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 4, "intentos": 5 },
+            "tiros3": { "aciertos": 2, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-5",
+            "nombre": "Hugo Alcaraz Cerdà",
+            "puntos": 13,
+            "minutos": 35,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 3, "intentos": 4 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-6",
+            "nombre": "Nacho Escrivà Moreno",
+            "puntos": 13,
+            "minutos": 22,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 4, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-13",
+            "nombre": "Jordi Furió Ferrer",
+            "puntos": 4,
+            "minutos": 27,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 0, "intentos": 4 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-14",
+            "nombre": "Leo Soler Llopis",
+            "puntos": 12,
+            "minutos": 24,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 4, "intentos": 6 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-15",
+            "nombre": "Marc Roig Furió",
+            "puntos": 15,
+            "minutos": 35,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 4, "intentos": 7 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-16",
+            "nombre": "Rubén Moreno Peris",
+            "puntos": 6,
+            "minutos": 26,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 0, "intentos": 3 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-17",
+            "nombre": "Toni Monleón Bosch",
+            "puntos": 16,
+            "minutos": 33,
+            "tirosLibres": { "aciertos": 5, "intentos": 6 },
+            "tiros2": { "aciertos": 4, "intentos": 7 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-18",
+            "nombre": "Víctor Peris Máñez",
+            "puntos": 7,
+            "minutos": 35,
+            "tirosLibres": { "aciertos": 3, "intentos": 5 },
+            "tiros2": { "aciertos": 2, "intentos": 6 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-6",
@@ -153,7 +743,125 @@
       "nombre": "Pabellón Albufera",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": false
+    "enDirecto": false,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-7",
+            "nombre": "Saúl Navarro Ribes",
+            "puntos": 7,
+            "minutos": 21,
+            "tirosLibres": { "aciertos": 3, "intentos": 5 },
+            "tiros2": { "aciertos": 2, "intentos": 3 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-8",
+            "nombre": "Oriol Llopis Guillem",
+            "puntos": 17,
+            "minutos": 34,
+            "tirosLibres": { "aciertos": 2, "intentos": 4 },
+            "tiros2": { "aciertos": 6, "intentos": 10 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-9",
+            "nombre": "Gonzalo Cuenca Navarro",
+            "puntos": 12,
+            "minutos": 19,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 5, "intentos": 7 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-10",
+            "nombre": "Álex Gil Pons",
+            "puntos": 6,
+            "minutos": 16,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 3, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-11",
+            "nombre": "Joan Cerdà Monleón",
+            "puntos": 11,
+            "minutos": 34,
+            "tirosLibres": { "aciertos": 2, "intentos": 2 },
+            "tiros2": { "aciertos": 3, "intentos": 7 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-12",
+            "nombre": "Eloy Pons Sanchis",
+            "puntos": 16,
+            "minutos": 20,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 6, "intentos": 7 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-19",
+            "nombre": "Aitor Beltrán Cuenca",
+            "puntos": 9,
+            "minutos": 26,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 2 },
+            "tiros3": { "aciertos": 1, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-20",
+            "nombre": "Iván Climent Soler",
+            "puntos": 8,
+            "minutos": 32,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 3, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-21",
+            "nombre": "Adrià Ribes Beltrán",
+            "puntos": 13,
+            "minutos": 28,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 6, "intentos": 9 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-22",
+            "nombre": "Raúl Sanchis Part",
+            "puntos": 11,
+            "minutos": 19,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 5, "intentos": 6 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-23",
+            "nombre": "Sergi Bosch Alcaraz",
+            "puntos": 11,
+            "minutos": 34,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 5, "intentos": 8 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-24",
+            "nombre": "Pau Part Gil",
+            "puntos": 19,
+            "minutos": 18,
+            "tirosLibres": { "aciertos": 2, "intentos": 4 },
+            "tiros2": { "aciertos": 7, "intentos": 10 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-7",
@@ -179,7 +887,125 @@
       "nombre": "Pabellón Municipal Turia",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": true
+    "enDirecto": true,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-1",
+            "nombre": "Dani Tormo Roig",
+            "puntos": 6,
+            "minutos": 9,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 1, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-2",
+            "nombre": "Biel Guillem Climent",
+            "puntos": 2,
+            "minutos": 12,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-3",
+            "nombre": "Lucas Ferrer Tormo",
+            "puntos": 4,
+            "minutos": 15,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 2 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-4",
+            "nombre": "Nuno Máñez Escrivà",
+            "puntos": 14,
+            "minutos": 11,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 4, "intentos": 4 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-5",
+            "nombre": "Hugo Alcaraz Cerdà",
+            "puntos": 2,
+            "minutos": 9,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-6",
+            "nombre": "Nacho Escrivà Moreno",
+            "puntos": 11,
+            "minutos": 10,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 2, "intentos": 3 },
+            "tiros3": { "aciertos": 2, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-19",
+            "nombre": "Aitor Beltrán Cuenca",
+            "puntos": 7,
+            "minutos": 8,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 3, "intentos": 3 },
+            "tiros3": { "aciertos": 0, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-20",
+            "nombre": "Iván Climent Soler",
+            "puntos": 4,
+            "minutos": 13,
+            "tirosLibres": { "aciertos": 2, "intentos": 3 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-21",
+            "nombre": "Adrià Ribes Beltrán",
+            "puntos": 2,
+            "minutos": 13,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-22",
+            "nombre": "Raúl Sanchis Part",
+            "puntos": 5,
+            "minutos": 13,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 4 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-23",
+            "nombre": "Sergi Bosch Alcaraz",
+            "puntos": 7,
+            "minutos": 14,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 0, "intentos": 2 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-24",
+            "nombre": "Pau Part Gil",
+            "puntos": 10,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 3, "intentos": 7 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-8",
@@ -205,7 +1031,125 @@
       "nombre": "Pabellón Albufera",
       "direccion": "C/ Ejemplo 10, Valencia"
     },
-    "enDirecto": true
+    "enDirecto": true,
+    "estadisticas": {
+      "local": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-7",
+            "nombre": "Saúl Navarro Ribes",
+            "puntos": 5,
+            "minutos": 10,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 3 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-8",
+            "nombre": "Oriol Llopis Guillem",
+            "puntos": 3,
+            "minutos": 10,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 4 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-9",
+            "nombre": "Gonzalo Cuenca Navarro",
+            "puntos": 0,
+            "minutos": 17,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 0, "intentos": 3 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          },
+          {
+            "jugadorId": "jug-10",
+            "nombre": "Álex Gil Pons",
+            "puntos": 2,
+            "minutos": 15,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 2 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-11",
+            "nombre": "Joan Cerdà Monleón",
+            "puntos": 3,
+            "minutos": 15,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 0, "intentos": 1 },
+            "tiros3": { "aciertos": 1, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-12",
+            "nombre": "Eloy Pons Sanchis",
+            "puntos": 3,
+            "minutos": 9,
+            "tirosLibres": { "aciertos": 1, "intentos": 1 },
+            "tiros2": { "aciertos": 1, "intentos": 2 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          }
+        ]
+      },
+      "visitante": {
+        "jugadores": [
+          {
+            "jugadorId": "jug-13",
+            "nombre": "Jordi Furió Ferrer",
+            "puntos": 12,
+            "minutos": 12,
+            "tirosLibres": { "aciertos": 0, "intentos": 0 },
+            "tiros2": { "aciertos": 3, "intentos": 7 },
+            "tiros3": { "aciertos": 2, "intentos": 2 }
+          },
+          {
+            "jugadorId": "jug-14",
+            "nombre": "Leo Soler Llopis",
+            "puntos": 0,
+            "minutos": 12,
+            "tirosLibres": { "aciertos": 0, "intentos": 2 },
+            "tiros2": { "aciertos": 0, "intentos": 1 },
+            "tiros3": { "aciertos": 0, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-15",
+            "nombre": "Marc Roig Furió",
+            "puntos": 3,
+            "minutos": 15,
+            "tirosLibres": { "aciertos": 1, "intentos": 3 },
+            "tiros2": { "aciertos": 1, "intentos": 3 },
+            "tiros3": { "aciertos": 0, "intentos": 3 }
+          },
+          {
+            "jugadorId": "jug-16",
+            "nombre": "Rubén Moreno Peris",
+            "puntos": 7,
+            "minutos": 10,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 4 },
+            "tiros3": { "aciertos": 1, "intentos": 1 }
+          },
+          {
+            "jugadorId": "jug-17",
+            "nombre": "Toni Monleón Bosch",
+            "puntos": 6,
+            "minutos": 15,
+            "tirosLibres": { "aciertos": 1, "intentos": 2 },
+            "tiros2": { "aciertos": 1, "intentos": 1 },
+            "tiros3": { "aciertos": 1, "intentos": 4 }
+          },
+          {
+            "jugadorId": "jug-18",
+            "nombre": "Víctor Peris Máñez",
+            "puntos": 4,
+            "minutos": 10,
+            "tirosLibres": { "aciertos": 0, "intentos": 1 },
+            "tiros2": { "aciertos": 2, "intentos": 5 },
+            "tiros3": { "aciertos": 0, "intentos": 0 }
+          }
+        ]
+      }
+    }
   },
   {
     "_id": "partido-9",

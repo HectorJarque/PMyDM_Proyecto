@@ -1,6 +1,12 @@
 package com.example.fbcv
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -12,6 +18,7 @@ import com.example.fbcv.navigation.Routes
 import com.example.fbcv.navigation.goTo
 import com.example.fbcv.ui.components.FbcvBottomBar
 import com.example.fbcv.ui.components.FbcvTopBar
+import com.example.fbcv.ui.theme.FbcvBlue
 
 @Composable
 fun FbcvApp() {
@@ -28,6 +35,9 @@ fun FbcvApp() {
                     onBack = { navController.popBackStack() },
                     onHome = { navController.goTo(Routes.HOME) }
                 )
+            } else {
+                // Sin barra, la zona del reloj sigue siendo azul (sus iconos son blancos).
+                Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(FbcvBlue))
             }
         },
         bottomBar = {

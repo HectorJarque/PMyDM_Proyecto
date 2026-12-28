@@ -1,5 +1,7 @@
 package com.example.fbcv.ui.screens.login
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -15,6 +17,8 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -26,20 +30,31 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.fbcv.BuildConfig
+import com.example.fbcv.data.AuthRepository
+import com.example.fbcv.data.User
+import com.example.fbcv.data.remote.AuthApi
 import com.example.fbcv.ui.theme.FbcvBlue
 import com.example.fbcv.ui.theme.FbcvOrange
-import com.example.fbcv.util.AuthValidator
 
 @Composable
-fun LoginScreen(onSuccess: (String) -> Unit) {
+fun LoginScreen(
+    onSuccess: (User) -> Unit,
+    viewModel: LoginViewModel = viewModel {
+        LoginViewModel(AuthRepository(AuthApi.create(BuildConfig.API_URL)))
+    }
+) {
+    val state by viewModel.state.collectAsState()
+    LaunchedEffect(state.user) { state.user?.let(onSuccess) }
+
     var registering by remember { mutableStateOf(false) }
     var name by remember { mutableStateOf("") }
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
-    var error by remember { mutableStateOf<String?>(null) }
 
     Column(
-        modifier = Modifier.fillMaxSize().padding(24.dp),
+        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
@@ -82,32 +97,30 @@ fun LoginScreen(onSuccess: (String) -> Unit) {
             modifier = Modifier.fillMaxWidth()
         )
 
-        error?.let {
+        state.error?.let {
             Spacer(Modifier.height(8.dp))
             Text(it, color = MaterialTheme.colorScheme.error)
         }
 
         Spacer(Modifier.height(16.dp))
         Button(
-            onClick = {
-                error = if (registering) {
-                    AuthValidator.validateRegister(name, email, password)
-                } else {
-                    AuthValidator.validateLogin(email, password)
-                }
-                if (error == null) {
-                    onSuccess(if (registering) name.trim() else email.trim().substringBefore("@"))
-                }
-            },
+            onClick = { viewModel.submit(registering, name, email, password) },
+            enabled = !state.loading && state.user == null,
             colors = ButtonDefaults.buttonColors(containerColor = FbcvOrange),
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text(if (registering) "Registrarme" else "Entrar")
+            Text(
+                when {
+                    state.loading -> "Conectando..."
+                    registering -> "Registrarme"
+                    else -> "Entrar"
+                }
+            )
         }
 
-        TextButton(onClick = {
+        TextButton(enabled = !state.loading, onClick = {
             registering = !registering
-            error = null
+            viewModel.clearError()
         }) {
             Text(
                 if (registering) "Ya tengo cuenta" else "No tengo cuenta: registrarme",

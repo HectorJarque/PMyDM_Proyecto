@@ -1,7 +1,6 @@
 package com.example.fbcv.data
 
 import android.content.Context
-import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
@@ -12,16 +11,21 @@ private val Context.dataStore by preferencesDataStore(name = "session")
 
 class SessionManager(private val context: Context) {
 
-    private val loggedKey = booleanPreferencesKey("logged_in")
+    private val idKey = stringPreferencesKey("user_id")
     private val nameKey = stringPreferencesKey("user_name")
+    private val emailKey = stringPreferencesKey("user_email")
 
-    val isLoggedIn: Flow<Boolean> = context.dataStore.data.map { it[loggedKey] ?: false }
+    // Se mira el id del servidor: las sesiones del login simulado anterior no valen.
+    val isLoggedIn: Flow<Boolean> = context.dataStore.data.map { it[idKey] != null }
     val userName: Flow<String> = context.dataStore.data.map { it[nameKey] ?: "" }
+    val userId: Flow<String> = context.dataStore.data.map { it[idKey].orEmpty() }
+    val userEmail: Flow<String> = context.dataStore.data.map { it[emailKey].orEmpty().lowercase() }
 
-    suspend fun saveSession(name: String) {
+    suspend fun saveSession(user: User) {
         context.dataStore.edit {
-            it[loggedKey] = true
-            it[nameKey] = name
+            it[idKey] = user.id
+            it[nameKey] = user.nombre
+            it[emailKey] = user.email
         }
     }
 
